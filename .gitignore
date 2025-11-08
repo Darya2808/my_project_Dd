@@ -1,0 +1,7 @@
+# игнорируемые файлы и директории
+*.pyc
+__pycache__/
+.idea/
+DS_Store
+.env
+.venv/
