@@ -42,4 +42,3 @@ masked_out_account = get_mask_account(input_account_number)
 # Вывод результата
 print(f"Счет {input_account_number}")
 print(f"{masked_out_account}")
-

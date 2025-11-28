@@ -1,12 +1,13 @@
 from datetime import datetime
 
-def filter_by_state(operations, state='EXECUTED') -> list:
-    """
-    Функция фильтрует список транзакций по состоянию.
 
-    :param transactions: Список словарей, содержащих транзакции.
+def filter_by_state(operations, state='EXECUTED') -> list:
+
+    """
+    Функция фильтрует список операций по состоянию.
+    :param operations: Список словарей, содержащих операции.
     :param state: Строка состояния (по умолчанию 'EXECUTED')
-    :return: Новый список, включающий только подходящие транзакции.
+    :return: Новый список, включающий только подходящие операции.
     """
     filtered_operations = [
         operation for operation in operations
@@ -15,13 +16,12 @@ def filter_by_state(operations, state='EXECUTED') -> list:
     return filtered_operations
 
 
-def sort_by_date(operations, ascending=False):
+def sort_by_date(operations, ascending=False) -> list:
     """
-    Функция сортирует список транзакций по дате.
-
-    :param transactions: Список словарей, содержащих транзакции.
+    Функция сортирует список операции по дате.
+    :param operations: Список словарей, содержащих операции.
     :param ascending: Порядок сортировки (True — возрастающая, False — убывающая)
-    :return: Отсортированный список транзакций.
+    :return: Отсортированный список операций.
     """
     sorted_operations = sorted(
         operations,
@@ -30,6 +30,9 @@ def sort_by_date(operations, ascending=False):
     )
     return sorted_operations
 
+    """
+     проверка работы функций
+     """
 
 transactions = [{'id': 41428829, 'state': 'EXECUTED', 'date': '2019-07-03T18:35:29.512364'},
                 {'id': 939719570, 'state': 'EXECUTED', 'date': '2018-06-30T02:08:58.425572'},

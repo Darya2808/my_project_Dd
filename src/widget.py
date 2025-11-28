@@ -1,5 +1,6 @@
 import re
 
+
 def get_mask_card_number(card_number: str) -> str:
 
     """      Функция, маскирующая номер карты,
@@ -13,13 +14,12 @@ def get_mask_card_number(card_number: str) -> str:
 
     raise ValueError(" Номер карты должен содержать 16 цифр")
 
-def get_mask_account(account_number: str) -> str:
 
-    """
+def get_mask_account(account_number: str) -> str:
+     """
      Функция маскировки номера счета,
      отображает последние 4 цифры
-     """
-
+      """
     if len(account_number) != 20:     # Проверка длины номера счета
 
         raise ValueError(" Номер счета должен содержать 20 цифр")
@@ -66,13 +66,9 @@ if __name__ == "__main__":
     # Выход: MasterCard 543212******9012
 
 
-
-
-
-
-
-
 from datetime import datetime
+
+
 def get_date(date_str: str) -> str:
     """
     Функция, преобразующая дату из формата "2024-03-11T02:26:18.671407" в формат "дд.мм.гггг".
